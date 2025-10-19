@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>To Do LIst</title>
+</head>
+
+<body>
+    <div class="container">
+        <h3>To Do List</h3>
+        <form action="" method="" id="form" class="form" onsubmit="addTask();return false;">
+            <div class="form-group">
+                <input type="text" name="textbox" id="textbox" class="form-control"
+                    placeholder="Add Your To do List !!!" autocomplete="off" autofocus />
+                <button type="submit" id="subbtn" class="subbtn">Submit</button>
+            </div>
+        </form>
+
+        <ul id="list-group" class="list-group">
+
+            <li class="completed">Testing Text
+                <div>
+                    <!--<button type="button" id="editbtn" class="editbtn"><i class="fas fa-edit"></i></button> -->
+                    <button type="button" id="dobtn" class="dobtn"><i class="fas fa-check"></i></button>
+                    <button type="button" id="delbtn" class="delbtn"><i class="fas fa-trash-alt"></i></button>
+                </div>
+            </li>
+
+        </ul>
+
+    </div>
+    <script src="./app.js" type="text/javascript"></script>
+</body>
+
+</html>
